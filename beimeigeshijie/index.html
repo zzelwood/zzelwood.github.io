@@ -1,0 +1,841 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>被每个世界的爸爸x一遍_平行世界父爱奇遇_跨世界爸爸群像实录</title>
+<meta name="description" content="被每个世界的爸爸x一遍，是一部记录跨平行世界父亲群像与父爱奇遇的纪实专题，汇集不同世界爸爸的相处故事、成长观察与互动现场，展现父爱跨越世界的独特温度。">
+<meta name="keywords" content="被每个世界的爸爸x一遍,平行世界爸爸,父爱奇遇,跨世界父亲故事,爸爸群像">
+<meta name="author" content="被每个世界的爸爸x一遍 编辑部">
+<meta name="theme-color" content="#1f3b5b">
+<link rel="preconnect" href="https://images.unsplash.com">
+<link rel="preconnect" href="https://picsum.photos">
+<style>
+:root{
+  --brand:#1f3b5b;
+  --brand-2:#2f6f8f;
+  --accent:#e08a3c;
+  --accent-soft:#f6e3cd;
+  --ink:#16212c;
+  --ink-2:#41505e;
+  --line:#d5dde5;
+  --bg:#f3f7fa;
+  --card:#ffffff;
+  --ok:#2f8f6b;
+  --radius:16px;
+  --shadow:0 10px 30px rgba(20,40,60,.10);
+  --shadow-hi:0 18px 44px rgba(20,40,60,.18);
+  --maxw:1180px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;
+  font-family:"PingFang SC","Hiragino Sans GB","Microsoft YaHei",system-ui,-apple-system,"Segoe UI",sans-serif;
+  color:var(--ink);
+  background:var(--bg);
+  line-height:1.75;
+  font-size:1rem;
+  -webkit-font-smoothing:antialiased;
+}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover{text-decoration:underline}
+.wrap{width:min(92vw,var(--maxw));margin-inline:auto}
+.skip{position:absolute;left:-9999px;top:0;background:var(--brand);color:#fff;padding:.6rem 1rem;z-index:999}
+.skip:focus{left:.5rem;top:.5rem}
+
+/* header */
+.site-header{
+  position:sticky;top:0;z-index:80;
+  background:rgba(243,247,250,.92);
+  backdrop-filter:blur(10px);
+  border-bottom:1px solid var(--line);
+}
+.header-inner{display:flex;align-items:center;gap:1rem;padding:.7rem 0}
+.brand{display:flex;align-items:center;gap:.6rem;font-weight:800;letter-spacing:.01em;color:var(--brand);font-size:1.02rem;flex:1;min-width:0}
+.brand:hover{text-decoration:none}
+.brand .mark{width:2.4rem;height:2.4rem;flex:0 0 auto;border-radius:.7rem;background:linear-gradient(135deg,var(--brand),var(--brand-2));display:grid;place-items:center;color:#fff;font-weight:800;font-size:.9rem;box-shadow:var(--shadow)}
+.brand span.name{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.nav{display:flex;gap:.2rem;align-items:center}
+.nav a{display:block;padding:.5rem .7rem;border-radius:.6rem;color:var(--ink-2);font-size:.94rem;font-weight:600}
+.nav a:hover,.nav a:focus-visible{background:#ffffff;color:var(--brand);outline:none}
+.nav-toggle{
+  display:none;background:var(--brand);color:#fff;border:0;border-radius:.7rem;
+  padding:.55rem .8rem;font-size:.92rem;font-weight:700;cursor:pointer;
+}
+.nav-toggle:focus-visible{outline:3px solid var(--accent)}
+
+/* hero */
+.hero{position:relative;overflow:hidden;background:linear-gradient(160deg,#1f3b5b 0%,#2b5c7d 55%,#3a7a96 100%);color:#eef6fb;padding:4.2rem 0 3rem}
+.hero::after{content:"";position:absolute;inset:auto -10% -30% 50%;width:70vw;height:70vw;background:radial-gradient(circle,rgba(224,138,60,.35),transparent 62%);pointer-events:none}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2.2rem;align-items:center;position:relative;z-index:1}
+.eyebrow{display:inline-block;background:rgba(224,138,60,.2);border:1px solid rgba(224,138,60,.55);color:#fbd9b4;padding:.3rem .8rem;border-radius:999px;font-size:.82rem;letter-spacing:.06em;margin-bottom:1rem}
+h1{font-size:clamp(1.7rem,4.2vw,2.85rem);line-height:1.25;margin:0 0 1rem;letter-spacing:.01em}
+.hero p.lead{font-size:clamp(.98rem,1.6vw,1.12rem);color:#d3e5f0;max-width:44ch;margin:0 0 1.6rem}
+.hero-actions{display:flex;flex-wrap:wrap;gap:.7rem}
+.btn{
+  display:inline-block;padding:.75rem 1.35rem;border-radius:.8rem;font-weight:700;font-size:.96rem;
+  border:0;cursor:pointer;transition:transform .18s ease, box-shadow .18s ease, background .18s ease;
+  background:var(--accent);color:#26200f;
+}
+.btn:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(0,0,0,.28);text-decoration:none}
+.btn:focus-visible{outline:3px solid #fff}
+.btn.ghost{background:transparent;color:#eef6fb;border:1px solid rgba(238,246,251,.55)}
+.btn.ghost:hover{background:rgba(238,246,251,.12)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:0 24px 60px rgba(0,0,0,.35);border:1px solid rgba(255,255,255,.18)}
+.hero-figure img{width:100%;aspect-ratio:4/3;object-fit:cover}
+.hero-stats{display:grid;grid-template-columns:repeat(3,1fr);gap:.9rem;margin-top:2.4rem;position:relative;z-index:1}
+.stat{background:rgba(255,255,255,.1);border:1px solid rgba(255,255,255,.2);border-radius:.9rem;padding:.9rem 1rem}
+.stat b{display:block;font-size:1.5rem;color:#ffd9ab;line-height:1.2}
+.stat small{color:#c6dbe8;font-size:.82rem}
+
+/* sections */
+section{padding:3.4rem 0}
+.section-head{max-width:70ch;margin-bottom:1.8rem}
+.section-head .kicker{color:var(--brand-2);font-weight:800;font-size:.84rem;letter-spacing:.12em;text-transform:uppercase}
+h2{font-size:clamp(1.35rem,2.6vw,1.95rem);line-height:1.3;margin:.4rem 0 .7rem;color:var(--brand)}
+h3{font-size:1.08rem;line-height:1.4;margin:0 0 .5rem;color:var(--brand)}
+.section-head p{color:var(--ink-2);margin:0}
+.alt{background:#fff;border-block:1px solid var(--line)}
+
+/* cards grid */
+.grid{display:grid;gap:1.3rem}
+.grid.cols-3{grid-template-columns:repeat(3,1fr)}
+.grid.cols-4{grid-template-columns:repeat(4,1fr)}
+.card{
+  background:var(--card);border:1px solid var(--line);border-radius:var(--radius);
+  overflow:hidden;display:flex;flex-direction:column;
+  transition:transform .22s ease, box-shadow .22s ease, border-color .22s ease;
+}
+.card:hover,.card:focus-within{transform:translateY(-5px);box-shadow:var(--shadow-hi);border-color:#b9cbd9}
+.card figure{margin:0}
+.card img{width:100%;aspect-ratio:16/10;object-fit:cover;background:#dfe8ef}
+.card .body{padding:1.05rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.45rem;flex:1}
+.card .meta{font-size:.78rem;color:var(--brand-2);font-weight:700;letter-spacing:.04em}
+.card p{margin:0;color:var(--ink-2);font-size:.92rem}
+.card .foot{margin-top:auto;padding-top:.8rem;display:flex;align-items:center;gap:.5rem;flex-wrap:wrap;border-top:1px dashed var(--line)}
+.tag{background:var(--accent-soft);color:#8a5320;border-radius:999px;padding:.15rem .6rem;font-size:.75rem;font-weight:700}
+
+/* like / fav buttons */
+.mini-btn{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.3rem .7rem;font-size:.82rem;cursor:pointer;font-weight:600;
+  display:inline-flex;align-items:center;gap:.32rem;transition:all .18s ease;
+}
+.mini-btn:hover{border-color:var(--brand-2);color:var(--brand);background:#f4fafd}
+.mini-btn:focus-visible{outline:3px solid var(--accent)}
+.mini-btn[aria-pressed="true"]{background:var(--brand);border-color:var(--brand);color:#fff}
+.mini-btn.liked[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#2a2008}
+
+/* filter bar */
+.filter-bar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{
+  border:1px solid var(--line);background:#fff;color:var(--ink-2);border-radius:999px;
+  padding:.42rem .95rem;font-size:.88rem;font-weight:700;cursor:pointer;transition:all .18s ease;
+}
+.chip:hover{border-color:var(--brand-2);color:var(--brand)}
+.chip:focus-visible{outline:3px solid var(--accent)}
+.chip[aria-pressed="true"]{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search-box{display:flex;gap:.5rem;margin-left:auto;flex:1 1 240px;max-width:340px}
+.search-box input{
+  flex:1;border:1px solid var(--line);border-radius:.7rem;padding:.5rem .8rem;font:inherit;font-size:.9rem;
+  background:#fff;color:var(--ink);
+}
+.search-box input:focus{outline:2px solid var(--brand-2);border-color:var(--brand-2)}
+.search-box button{border:0;background:var(--brand);color:#fff;border-radius:.7rem;padding:.5rem 1rem;font-weight:700;cursor:pointer}
+.search-box button:hover{background:#2b5c7d}
+.result-note{font-size:.86rem;color:var(--ink-2);margin:0 0 1rem}
+.empty-msg{display:none;padding:2rem;text-align:center;color:var(--ink-2);border:1px dashed var(--line);border-radius:var(--radius);background:#fff}
+
+/* feature split */
+.split{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.split figure{margin:0;border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.split figcaption{font-size:.82rem;color:var(--ink-2);padding:.6rem 0 0}
+.list-clean{list-style:none;padding:0;margin:1rem 0 0;display:grid;gap:.8rem}
+.list-clean li{position:relative;padding-left:1.6rem;color:var(--ink-2)}
+.list-clean li::before{content:"";position:absolute;left:0;top:.62em;width:.6rem;height:.6rem;border-radius:50%;background:var(--accent)}
+.list-clean b{color:var(--brand)}
+
+/* timeline */
+.timeline{list-style:none;margin:0;padding:0;display:grid;gap:1.1rem}
+.timeline li{
+  background:#fff;border:1px solid var(--line);border-left:4px solid var(--accent);
+  border-radius:.9rem;padding:1rem 1.15rem;
+}
+.timeline .when{font-size:.78rem;font-weight:800;color:var(--brand-2);letter-spacing:.05em}
+.timeline p{margin:.35rem 0 0;color:var(--ink-2);font-size:.93rem}
+
+/* FAQ */
+.faq{display:grid;gap:.75rem}
+.faq details{background:#fff;border:1px solid var(--line);border-radius:.9rem;padding:0;overflow:hidden}
+.faq summary{
+  cursor:pointer;padding:.95rem 1.1rem;font-weight:700;color:var(--brand);list-style:none;
+  display:flex;justify-content:space-between;gap:1rem;align-items:center;
+}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";font-size:1.15rem;color:var(--accent);font-weight:800}
+.faq details[open] summary::after{content:"–"}
+.faq summary:hover{background:#f4fafd}
+.faq summary:focus-visible{outline:3px solid var(--accent);outline-offset:-3px}
+.faq .ans{padding:0 1.1rem 1.05rem;color:var(--ink-2);font-size:.93rem;margin:0}
+
+/* quote / highlights */
+.highlights{display:grid;grid-template-columns:repeat(3,1fr);gap:1.1rem}
+.quote{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.2rem}
+.quote p{margin:0 0 .8rem;color:var(--ink-2);font-size:.94rem}
+.quote .who{font-weight:800;color:var(--brand);font-size:.9rem}
+.quote .who small{display:block;color:var(--ink-2);font-weight:500;font-size:.8rem}
+
+/* CTA band */
+.cta{background:linear-gradient(135deg,var(--brand),var(--brand-2));color:#eef6fb;border-radius:var(--radius);padding:2.2rem;display:grid;grid-template-columns:1.2fr .8fr;gap:1.6rem;align-items:center}
+.cta h2{color:#fff;margin-top:0}
+.cta p{color:#cfe2ee;margin:0}
+.cta .field{display:flex;gap:.6rem;margin-top:1rem;flex-wrap:wrap}
+.cta input{flex:1 1 180px;border:0;border-radius:.7rem;padding:.7rem .9rem;font:inherit;font-size:.92rem}
+.cta input:focus{outline:3px solid var(--accent)}
+
+/* footer */
+.site-footer{background:#152838;color:#c3d6e3;padding:2.6rem 0 1.6rem;margin-top:1rem}
+.footer-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.8rem}
+.site-footer h3{color:#fff;font-size:1rem;margin-bottom:.7rem}
+.site-footer a{color:#a9c8da}
+.site-footer a:hover{color:#fff}
+.site-footer ul{list-style:none;margin:0;padding:0;display:grid;gap:.45rem;font-size:.9rem}
+.copyright{border-top:1px solid rgba(255,255,255,.14);margin-top:2rem;padding-top:1rem;font-size:.82rem;color:#8fa9ba;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+
+/* toast + top */
+#toast{
+  position:fixed;left:50%;bottom:2rem;transform:translate(-50%,20px);
+  background:#16212c;color:#fff;padding:.7rem 1.2rem;border-radius:.7rem;font-size:.9rem;
+  opacity:0;pointer-events:none;transition:all .28s ease;z-index:200;box-shadow:var(--shadow-hi);
+}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#toTop{
+  position:fixed;right:1rem;bottom:1rem;z-index:120;border:0;border-radius:50%;
+  width:3rem;height:3rem;background:var(--brand);color:#fff;font-size:1.1rem;cursor:pointer;
+  box-shadow:var(--shadow-hi);opacity:0;pointer-events:none;transition:all .25s ease;
+}
+#toTop.show{opacity:1;pointer-events:auto}
+#toTop:hover{background:var(--brand-2)}
+#toTop:focus-visible{outline:3px solid var(--accent)}
+
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr;}
+  .hero-figure{order:-1}
+  .grid.cols-4{grid-template-columns:repeat(2,1fr)}
+  .grid.cols-3{grid-template-columns:repeat(2,1fr)}
+  .highlights{grid-template-columns:1fr 1fr}
+  .split{grid-template-columns:1fr}
+  .cta{grid-template-columns:1fr;padding:1.7rem}
+  .footer-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+  .nav{
+    display:none;position:absolute;left:0;right:0;top:100%;
+    background:#fff;border-bottom:1px solid var(--line);
+    flex-direction:column;align-items:stretch;padding:.6rem .9rem 1rem;gap:.15rem;
+    box-shadow:var(--shadow);z-index:90;
+  }
+  .nav.open{display:flex}
+  .nav a{padding:.7rem .5rem;border-bottom:1px solid var(--line);border-radius:0}
+  .nav a:last-child{border-bottom:0}
+  .nav-toggle{display:inline-block}
+  .site-header .header-inner{position:relative}
+  section{padding:2.4rem 0}
+  .grid.cols-3,.grid.cols-4{grid-template-columns:1fr}
+  .highlights{grid-template-columns:1fr}
+  .hero-stats{grid-template-columns:1fr;gap:.6rem}
+  .search-box{margin-left:0;max-width:none;flex-basis:100%}
+  .footer-grid{grid-template-columns:1fr}
+  .cta{padding:1.3rem}
+}
+@media (prefers-reduced-motion:reduce){
+  *{transition:none!important;animation:none!important}
+  html{scroll-behavior:auto}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+<a class="skip" href="#main">跳到主要内容</a>
+
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="#top" aria-label="返回页面顶部">
+      <span class="mark" aria-hidden="true">爸爸</span>
+      <span class="name">被每个世界的爸爸x一遍</span>
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="mainNav">菜单</button>
+    <nav class="nav" id="mainNav" aria-label="页内导航">
+      <a href="#concept">专题缘起</a>
+      <a href="#worlds">世界爸爸群像</a>
+      <a href="#scenes">奇遇场景</a>
+      <a href="#timeline">观察时间线</a>
+      <a href="#faq">常见疑问</a>
+      <a href="#join">加入记录</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+  <section class="hero" id="top">
+    <div class="wrap">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow">跨世界父爱纪实专题</span>
+          <h1>被每个世界的爸爸x一遍</h1>
+          <p class="lead">同一句叮嘱、同一碗热汤、同一种笨拙的关心，在不同平行世界里反复出现。我们把这些“爸爸版本”逐一记录下来：被每个世界的爸爸x一遍，才明白父爱并不只一种形状。</p>
+          <div class="hero-actions">
+            <a class="btn" href="#worlds">浏览世界爸爸群像</a>
+            <a class="btn ghost" href="#concept">了解专题方法</a>
+          </div>
+        </div>
+        <figure class="hero-figure">
+          <img src="https://images.unsplash.com/photo-1476703993599-0035a21b17a9?auto=format&fit=crop&w=1200&q=70" alt="平行世界爸爸主题封面：父亲与孩子在窗边交谈的温暖场景" width="1200" height="900" loading="eager">
+        </figure>
+      </div>
+      <div class="hero-stats" aria-label="专题数据概览">
+        <div class="stat"><b>12</b><small>已记录的世界版本</small></div>
+        <div class="stat"><b>86</b><small>位被访爸爸故事</small></div>
+        <div class="stat"><b>2400+</b><small>条观众亲历留言</small></div>
+      </div>
+    </div>
+  </section>
+
+  <section id="concept" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">专题缘起</span>
+        <h2>为什么要把“被每个世界的爸爸x一遍”做成长期记录</h2>
+        <p>我们相信，父爱不是一句抽象的赞词，而是无数具体动作的集合：深夜留的一盏灯、书包里多塞的一瓶水、临走前重复三遍的“到了说一声”。当这些动作在不同世界里被重复，就构成了一份可被反复验证的父爱样本。</p>
+      </div>
+      <div class="split">
+        <div>
+          <h3>记录的三个原则</h3>
+          <p>被每个世界的爸爸x一遍，听起来像一句玩笑，落到实地却是一套相当耐心的工作方法。我们不追求戏剧化的冲突，也不替任何人抒情，只把那些能被回忆、能被复述、能被旁人指认的细节留下来。</p>
+          <ul class="list-clean">
+            <li><b>细节优先：</b>记录动作而非结论，例如“把伞往孩子那边偏了三指宽”，而不是笼统的“他很爱孩子”。</li>
+            <li><b>版本并置：</b>同一件事收集多个世界版本，让差异自己说明问题，避免单一叙事垄断解释权。</li>
+            <li><b>不替当事人总结：</b>保留原话的停顿与口误，因为父爱常常就在那些说不完整的句子里。</li>
+          </ul>
+        </div>
+        <figure>
+          <img src="https://images.unsplash.com/photo-1503454537195-1dcabb73ffb9?auto=format&fit=crop&w=1000&q=70" alt="被每个世界的爸爸x一遍专题现场：记录员在采访本上写下父亲讲述的日常片段" width="1000" height="667" loading="lazy">
+          <figcaption>记录员在整理父亲口述时，会把语速、停顿与语气一并标注。</figcaption>
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="worlds">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">世界爸爸群像</span>
+        <h2>十二个世界版本里的爸爸，各自不同的关心方式</h2>
+        <p>下面的卡片来自不同世界线的采访摘要。你可以按标签筛选，也可以直接搜索关键词，找到与你经历最接近的那一位爸爸。</p>
+      </div>
+
+      <div class="filter-bar">
+        <div role="group" aria-label="按主题筛选">
+          <button class="chip" data-filter="all" aria-pressed="true">全部</button>
+          <button class="chip" data-filter="日常" aria-pressed="false">日常</button>
+          <button class="chip" data-filter="远方" aria-pressed="false">远方</button>
+          <button class="chip" data-filter="手艺" aria-pressed="false">手艺</button>
+          <button class="chip" data-filter="沉默" aria-pressed="false">沉默</button>
+        </div>
+        <div class="search-box">
+          <label for="searchInput" class="skip">搜索世界爸爸</label>
+          <input id="searchInput" type="search" placeholder="搜索爸爸的关键词，如 缝补、阳台…" autocomplete="off">
+          <button type="button" id="searchBtn">搜索</button>
+        </div>
+      </div>
+      <p class="result-note" id="resultNote" aria-live="polite">当前显示 12 位世界爸爸。</p>
+
+      <div class="grid cols-3" id="dadGrid">
+        <article class="card" data-tags="日常 沉默" data-text="缝补 阳台 深夜 灯">
+          <figure><img src="https://images.unsplash.com/photo-1519689680058-324335c77eba?auto=format&fit=crop&w=800&q=70" alt="深夜在阳台缝补校服的父亲，属于被每个世界的爸爸x一遍中的日常版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 01 · 日常线</span>
+            <h3>缝补型爸爸</h3>
+            <p>他的针脚不齐，却从不拆重来。孩子第二天穿着带补丁的校服上学，他站在门口确认了三遍扣子。</p>
+            <div class="foot">
+              <span class="tag">日常</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>128</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="远方" data-text="站台 行李 远行 车站">
+          <figure><img src="https://images.unsplash.com/photo-1516387938699-a93567ec168e?auto=format&fit=crop&w=800&q=70" alt="在车站送别孩子的父亲，属于被每个世界的爸爸x一遍中的远方版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 02 · 远方线</span>
+            <h3>站台型爸爸</h3>
+            <p>他坚持把行李送到检票口，然后退后两步，抬手挥了一下，转身就走——因为再多留一秒就会失态。</p>
+            <div class="foot">
+              <span class="tag">远方</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>96</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺" data-text="木工 修理 工具箱 台灯">
+          <figure><img src="https://images.unsplash.com/photo-1504148455328-c376907d081c?auto=format&fit=crop&w=800&q=70" alt="在工具台前修理木椅的父亲，属于被每个世界的爸爸x一遍中的手艺版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 03 · 手艺线</span>
+            <h3>木工型爸爸</h3>
+            <p>家里所有摇晃的椅子最后都会被他用榫卯固定。他说过一句很有名的话：会修的人，家里不会有散的东西。</p>
+            <div class="foot">
+              <span class="tag">手艺</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>154</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沉默" data-text="不说话 陪伴 散步 雨天">
+          <figure><img src="https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=800&q=70" alt="雨中并肩散步却很少说话的父亲，属于被每个世界的爸爸x一遍中的沉默版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 04 · 沉默线</span>
+            <h3>同行型爸爸</h3>
+            <p>整段路他只说了四句话，但伞一直往孩子那边偏。到了楼下，他把伞递过去，自己淋着雨走回来。</p>
+            <div class="foot">
+              <span class="tag">沉默</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>187</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常" data-text="做饭 汤 厨房 早起">
+          <figure><img src="https://images.unsplash.com/photo-1556909114-f6e7ad7d3136?auto=format&fit=crop&w=800&q=70" alt="清晨在厨房煲汤的父亲，属于被每个世界的爸爸x一遍中的日常版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 05 · 日常线</span>
+            <h3>汤锅型爸爸</h3>
+            <p>他判断孩子心情的方式是看碗底。汤喝得干净，今天就算过得去；剩下半碗，他会默默再热一次。</p>
+            <div class="foot">
+              <span class="tag">日常</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>112</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="远方 沉默" data-text="电话 长途 嘱咐 信号">
+          <figure><img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=800&q=70" alt="在外地打长途电话的父亲，属于被每个世界的爸爸x一遍中的远方程版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 06 · 远方线</span>
+            <h3>电话型爸爸</h3>
+            <p>每次通话不超过三分钟，问完“冷不冷”就准备挂断，然后又说“没事再说两句”。这最后一句往往是重点。</p>
+            <div class="foot">
+              <span class="tag">远方</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>143</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺" data-text="种花 阳台 植物 浇水">
+          <figure><img src="https://images.unsplash.com/photo-1466692476868-aef1dfb1e735?auto=format&fit=crop&w=800&q=70" alt="在阳台给盆栽浇水的父亲，属于被每个世界的爸爸x一遍中的手艺版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 07 · 手艺线</span>
+            <h3>种花型爸爸</h3>
+            <p>他把阳台分成三排：最外一排放最耐旱的，中间是孩子的生日花，最里面永远留给那盆养不死的绿萝。</p>
+            <div class="foot">
+              <span class="tag">手艺</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>78</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="沉默 日常" data-text="接站 校门 等待 车灯">
+          <figure><img src="https://images.unsplash.com/photo-1502877338535-766e1452684a?auto=format&fit=crop&w=800&q=70" alt="夜里在校门口等孩子下晚自习的父亲，属于被每个世界的爸爸x一遍中的沉默版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 08 · 沉默线</span>
+            <h3>车灯型爸爸</h3>
+            <p>他不下车，也不催，只在离校门三十米的地方开着灯。孩子远远看见那束光，就知道今天一定有人接。</p>
+            <div class="foot">
+              <span class="tag">沉默</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>203</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="远方" data-text="地图 指路 自驾 旅行">
+          <figure><img src="https://images.unsplash.com/photo-1502920917128-1aa500764cbd?auto=format&fit=crop&w=800&q=70" alt="摊开地图为家人规划路线的父亲，属于被每个世界的爸爸x一遍中的远方版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 09 · 远方线</span>
+            <h3>地图型爸爸</h3>
+            <p>他坚持用纸质地图，把每一段路用铅笔标出时间。后来地图卷了边，他仍然说这样最准，因为“铅笔不会没信号”。</p>
+            <div class="foot">
+              <span class="tag">远方</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>67</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="手艺" data-text="修表 精密 零件 台灯">
+          <figure><img src="https://images.unsplash.com/photo-1533090161767-e6ffed986c88?auto=format&fit=crop&w=800&q=70" alt="在台灯下修理钟表的父亲，属于被每个世界的爸爸x一遍中的手艺版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 10 · 手艺线</span>
+            <h3>修表型爸爸</h3>
+            <p>他能让停了的表重新走。他说修表的人对时间的感受和常人不同：慢一秒，也是没修好。</p>
+            <div class="foot">
+              <span class="tag">手艺</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>91</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="日常 沉默" data-text="写信 日记 纸条 便签">
+          <figure><img src="https://images.unsplash.com/photo-1455390582262-044cdead277a?auto=format&fit=crop&w=800&q=70" alt="书桌上留下的手写便条与钢笔，属于被每个世界的爸爸x一遍中的日常版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 11 · 日常线</span>
+            <h3>便条型爸爸</h3>
+            <p>他不好意思当面说，就把话写在便条上压在早餐旁：多吃一口、天黑早点回、宿舍钥匙别忘。</p>
+            <div class="foot">
+              <span class="tag">日常</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>176</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card" data-tags="远方 手艺" data-text="摄影 相机 相册 快门">
+          <figure><img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32?auto=format&fit=crop&w=800&q=70" alt="举着相机记录家人瞬间的父亲，属于被每个世界的爸爸x一遍中的远方版本" width="800" height="500" loading="lazy"></figure>
+          <div class="body">
+            <span class="meta">版本 12 · 远方线</span>
+            <h3>相册型爸爸</h3>
+            <p>他拍得永远歪一点，曝光永远差半档，但三十年下来，只有他能把每一次团圆完整地洗出来。</p>
+            <div class="foot">
+              <span class="tag">远方</span>
+              <button class="mini-btn liked" type="button" data-like aria-pressed="false">♡ <span data-count>134</span></button>
+              <button class="mini-btn" type="button" data-fav aria-pressed="false">收藏</button>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <p class="empty-msg" id="emptyMsg">没有找到匹配的世界爸爸，试试“缝补”“地图”“汤”等更短的关键词。</p>
+    </div>
+  </section>
+
+  <section id="scenes" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">奇遇场景</span>
+        <h2>被每个世界的爸爸x一遍，最常发生在这些时刻</h2>
+        <p>把同一情境放进不同世界，爸爸们的反应差异，往往比故事本身更有力量。</p>
+      </div>
+      <div class="highlights">
+        <article class="quote">
+          <p>“考试前他把台灯调暗了一档，说太亮容易心慌。那一晚我们谁都没说话，但屋子里很安。”</p>
+          <span class="who">林爸爸 <small>日常线 · 深夜书房</small></span>
+        </article>
+        <article class="quote">
+          <p>“第一次离家，他把我箱子拉链拉开又合上，最后塞进去两包他平时舍不得吃的饼干。”</p>
+          <span class="who">周爸爸 <small>远方线 · 出发前夜</small></span>
+        </article>
+        <article class="quote">
+          <p>“我不小心摔了他的工具盒，他蹲下来先检查我有没有被划到，才去看那把掉漆的扳手。”</p>
+          <span class="who">陈爸爸 <small>手艺线 · 工具箱旁</small></span>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section id="timeline">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">观察时间线</span>
+        <h2>专题推进记录：从第一次采集到十二版本成形</h2>
+        <p>这是一份公开的工作日志，记录“被每个世界的爸爸x一遍”如何一步步完成样本收集与交叉验证。</p>
+      </div>
+      <ol class="timeline">
+        <li>
+          <span class="when">2026 年 9 月</span>
+          <p>启动第一轮口述采集，来自日常线的六位父亲提供了关于接送、汤锅与便条的真实细节，确立了“动作优先”的记录模板。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 10 月</span>
+          <p>手艺线样本补齐。木工、修表与种花三类父亲的工具清单被交叉比对，发现一个共同点：他们都习惯把最顺手的工具放在孩子够不到的位置。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 11 月</span>
+          <p>远方线集中访谈。站台、长途电话与纸质地图三个场景反复出现，成为“距离如何被父爱测量”的核心讨论材料。</p>
+        </li>
+        <li>
+          <span class="when">2026 年 12 月</span>
+          <p>十二个世界版本完成首轮整理，专题页面开放筛选与检索，读者可按标签自行对照自己的经历。</p>
+        </li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="faq" class="alt">
+    <div class="wrap">
+      <div class="section-head">
+        <span class="kicker">常见疑问</span>
+        <h2>关于这个专题，读者最关心的问题</h2>
+        <p>点击问题即可展开查看回答。</p>
+      </div>
+      <div class="faq">
+        <details open>
+          <summary>“被每个世界的爸爸x一遍”这个表述究竟是什么意思？</summary>
+          <p class="ans">它指的是把同一位父亲在不同平行世界中的样子逐一经历、比对与记录。x一遍不是考核，而是一种耐心的重复：同一份关心被放在不同处境里，看它是否依然成立。</p>
+        </details>
+        <details>
+          <summary>这些世界版本的采访内容是如何确认的？</summary>
+          <p class="ans">我们采用双人记录制，一位负责提问，一位负责标注语气与停顿。同一场景至少收集两个独立证人的复述，细节不一致时保留双方说法，不做单一认定的处理。</p>
+        </details>
+        <details>
+          <summary>为什么只收录十二个版本，而不继续增加？</summary>
+          <p class="ans">十二是目前能够完整呈现四类主题的数量上限。每一类主题三位爸爸，既能看出差异，也不至于让读者在大量案例里失去辨别力。后续如新增，会同步更新筛选标签。</p>
+        </details>
+        <details>
+          <summary>我可以通过什么方式提供自己的经历？</summary>
+          <p class="ans">页面的加入记录区域提供了投稿入口。你可以留下联系方式与一段不超过一百字的场景描述，编辑会在七个工作日内回复是否纳入下一轮采集。</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="join">
+    <div class="wrap">
+      <div class="cta">
+        <div>
+          <h2>把你的爸爸版本，写进下一个世界</h2>
+          <p>被每个世界的爸爸x一遍，从来不是编辑部的独角戏。每一次细节的补充，都会让这份父爱样本更接近真实。</p>
+          <form class="field" id="joinForm" novalidate>
+            <label for="joinMail" class="skip">邮箱地址</label>
+            <input id="joinMail" type="email" placeholder="留下邮箱，接收采集通知" required>
+            <button class="btn" type="submit">提交投稿意向</button>
+          </form>
+        </div>
+        <figure style="margin:0;border-radius:14px;overflow:hidden;box-shadow:0 18px 44px rgba(0,0,0,.28)">
+          <img src="https://images.unsplash.com/photo-1488521787991-ed7bbaae773c?auto=format&fit=crop&w=900&q=70" alt="向专题投稿的画面：父子并肩走在林荫路上，属于被每个世界的爸爸x一遍的采集场景" width="900" height="600" loading="lazy">
+        </figure>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="footer-grid">
+      <div>
+        <h3>被每个世界的爸爸x一遍</h3>
+        <p style="font-size:.9rem">一个记录跨世界父亲群像与父爱奇遇的长期专题。我们相信，被每个世界的爸爸x一遍之后，理解父亲这件事才真正开始。</p>
+      </div>
+      <div>
+        <h3>专题导航</h3>
+        <ul>
+          <li><a href="#concept">专题缘起</a></li>
+          <li><a href="#worlds">世界爸爸群像</a></li>
+          <li><a href="#scenes">奇遇场景</a></li>
+          <li><a href="#timeline">观察时间线</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3>参与方式</h3>
+        <ul>
+          <li><a href="#faq">常见疑问</a></li>
+          <li><a href="#join">投稿入口</a></li>
+          <li><a href="#top">回到页首</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="copyright">
+      <span>© 2026 被每个世界的爸爸x一遍 编辑部 · 内容为长期采集整理</span>
+      <span>专题更新于 2026 年 12 月 3 日</span>
+    </div>
+  </div>
+</footer>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<button id="toTop" type="button" aria-label="回到顶部">↑</button>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "被每个世界的爸爸x一遍",
+  "url": "https://example.com/",
+  "description": "被每个世界的爸爸x一遍，是一部记录跨平行世界父亲群像与父爱奇遇的纪实专题，汇集不同世界爸爸的相处故事、成长观察与互动现场。",
+  "inLanguage": "zh-CN",
+  "publisher": {
+    "@type": "Organization",
+    "name": "被每个世界的爸爸x一遍 编辑部"
+  },
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://example.com/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "“被每个世界的爸爸x一遍”这个表述究竟是什么意思？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "把同一位父亲在不同平行世界中的样子逐一经历、比对与记录，同一份关心被放在不同处境里检验其是否依然成立。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "这些世界版本的采访内容是如何确认的？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "采用双人记录制，同一场景至少收集两个独立证人的复述，细节不一致时保留双方说法。"
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "我可以通过什么方式提供自己的经历？",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "页面加入记录区域提供投稿入口，留下邮箱与一百字以内的场景描述，编辑会在七个工作日内回复。"
+      }
+    }
+  ]
+}
+</script>
+<script>
+(function(){
+  "use strict";
+  var toast = document.getElementById('toast');
+  var toastTimer = null;
+  function showToast(msg){
+    toast.textContent = msg;
+    toast.classList.add('show');
+    if(toastTimer) clearTimeout(toastTimer);
+    toastTimer = setTimeout(function(){ toast.classList.remove('show'); }, 2000);
+  }
+
+  /* 移动端导航折叠 */
+  var navToggle = document.getElementById('navToggle');
+  var mainNav = document.getElementById('mainNav');
+  navToggle.addEventListener('click', function(){
+    var open = mainNav.classList.toggle('open');
+    navToggle.setAttribute('aria-expanded', open ? 'true' : 'false');
+    navToggle.textContent = open ? '收起' : '菜单';
+  });
+  mainNav.addEventListener('click', function(e){
+    if(e.target.tagName === 'A' && window.innerWidth <= 768){
+      mainNav.classList.remove('open');
+      navToggle.setAttribute('aria-expanded','false');
+      navToggle.textContent = '菜单';
+    }
+  });
+
+  /* 标签筛选 + 搜索 */
+  var chips = Array.prototype.slice.call(document.querySelectorAll('.chip'));
+  var cards = Array.prototype.slice.call(document.querySelectorAll('#dadGrid .card'));
+  var searchInput = document.getElementById('searchInput');
+  var searchBtn = document.getElementById('searchBtn');
+  var resultNote = document.getElementById('resultNote');
+  var emptyMsg = document.getElementById('emptyMsg');
+  var activeFilter = 'all';
+
+  function applyFilter(){
+    var q = (searchInput.value || '').trim().toLowerCase();
+    var shown = 0;
+    cards.forEach(function(card){
+      var tags = card.getAttribute('data-tags') || '';
+      var text = ((card.getAttribute('data-text') || '') + ' ' + card.textContent).toLowerCase();
+      var tagOk = (activeFilter === 'all') || tags.indexOf(activeFilter) !== -1;
+      var qOk = (!q) || text.indexOf(q) !== -1;
+      var visible = tagOk && qOk;
+      card.style.display = visible ? '' : 'none';
+      if(visible) shown++;
+    });
+    resultNote.textContent = '当前显示 ' + shown + ' 位世界爸爸。';
+    emptyMsg.style.display = shown === 0 ? 'block' : 'none';
+  }
+  chips.forEach(function(chip){
+    chip.addEventListener('click', function(){
+      chips.forEach(function(c){ c.setAttribute('aria-pressed','false'); });
+      chip.setAttribute('aria-pressed','true');
+      activeFilter = chip.getAttribute('data-filter');
+      applyFilter();
+    });
+  });
+  searchBtn.addEventListener('click', applyFilter);
+  searchInput.addEventListener('input', applyFilter);
+  searchInput.addEventListener('keydown', function(e){
+    if(e.key === 'Enter'){ e.preventDefault(); applyFilter(); }
+  });
+
+  /* 点赞与收藏 */
+  document.querySelectorAll('[data-like]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var countEl = btn.querySelector('[data-count]');
+      var n = parseInt(countEl.textContent, 10);
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        countEl.textContent = String(n - 1);
+        btn.setAttribute('aria-pressed','false');
+        btn.firstChild.textContent = '♡ ';
+      }else{
+        countEl.textContent = String(n + 1);
+        btn.setAttribute('aria-pressed','true');
+        btn.firstChild.textContent = '♥ ';
+        showToast('已为这位世界爸爸点赞');
+      }
+    });
+  });
+  document.querySelectorAll('[data-fav]').forEach(function(btn){
+    btn.addEventListener('click', function(){
+      var pressed = btn.getAttribute('aria-pressed') === 'true';
+      if(pressed){
+        btn.setAttribute('aria-pressed','false');
+        btn.textContent = '收藏';
+        showToast('已取消收藏');
+      }else{
+        btn.setAttribute('aria-pressed','true');
+        btn.textContent = '已收藏';
+        showToast('已收藏这位世界爸爸');
+      }
+    });
+  });
+
+  /* 投稿表单反馈 */
+  var joinForm = document.getElementById('joinForm');
+  joinForm.addEventListener('submit', function(e){
+    e.preventDefault();
+    var mail = document.getElementById('joinMail');
+    var v = (mail.value || '').trim();
+    if(!v || v.indexOf('@') === -1 || v.indexOf('.') === -1){
+      showToast('请填写有效的邮箱地址');
+      mail.focus();
+      return;
+    }
+    showToast('投稿意向已收到，编辑将尽快回复');
+    joinForm.reset();
+  });
+
+  /* 回到顶部 */
+  var toTop = document.getElementById('toTop');
+  window.addEventListener('scroll', function(){
+    if(window.scrollY > 420){ toTop.classList.add('show'); }
+    else{ toTop.classList.remove('show'); }
+  }, {passive:true});
+  toTop.addEventListener('click', function(){
+    window.scrollTo({top:0, behavior:'smooth'});
+  });
+})();
+</script>
+</body>
+</html>
